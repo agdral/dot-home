@@ -31,6 +31,6 @@ in {
   relative-motions = relativeP;
   full-border = pkgs.yaziPlugins.full-border;
   mount = pkgs.yaziPlugins.mount;
-  restore = pkgs.yaziPlugins.restore;
+  # restore = pkgs.yaziPlugins.restore;
   sudo = pkgs.yaziPlugins.sudo;
 }
