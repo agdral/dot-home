@@ -18,7 +18,7 @@ in {
   options.dotPack.${name} = mkEnableOption "${name}";
   config = mkIf cfg.${name} {
     home.packages = [
-      proton-pass
+      pkgs.proton-pass
     ];
   };
 }
